@@ -1,7 +1,7 @@
-! Title: Ci0x's Obsidian
+! Title: J0xi's Obsidian
 ! Info: Allowed Sites for Obsidian
-! https://codeberg.org/Ci0x/AdGuard/src/branch/main/Obsidian.txt
-! https://codeberg.org/Ci0x/AdGuard/raw/branch/main/Obsidian.txt
+
+
 ! ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 ! ....................................................................
 ! [G]
