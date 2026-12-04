@@ -1,0 +1,3 @@
+@@||www.etsy.com^$important,document
+@@||app.filen.io^$important,document
+@@||githubusercontent.com^$important,document
