@@ -1,1 +1,346 @@
+! Title: Ci0x's Blocklist
+! Info: Blocked Domains, Subdomains, APIs & CDNs
+! https://codeberg.org/Ci0x/AdGuard/src/branch/main/DNS/Ci0x-bList.txt
+! https://codeberg.org/Ci0x/AdGuard/raw/branch/main/DNS/Ci0x-bList.txt
+! .................................................................................................................
+! [123]
 
+! d
+||111movies.com^
+||2embed.*^
+
+! .................................................................................................................
+! [A]
+
+! d
+||abprintshop.com^
+||abyssplayer.com^
+||autoembed.*^
+||azmovies.*^
+
+! cdns
+||ancdn.com^
+
+! tlds
+||.adult^$important
+
+! .................................................................................................................
+! [B]
+
+! d
+||bigwarp.org^
+||b-movie.*^
+||bmovie.*^
+||bmovies.*^
+||btorrent.*^
+||burgerking.*^
+
+! sd
+||explicit.bing.net^
+
+! cdns
+||b-cdn.net^
+||boostrapcdn.com^
+
+! .................................................................................................................
+! [C]
+
+! d
+||cineb.*^
+||cineby.*^
+||c-movie.*^
+||cmovie.*^
+||cmovies.*^
+
+! cdns
+||cdn77.org^
+||cdnclouder.com^
+||lmjcdn.com^
+||mrskincdn.com^
+||naughtycdn.com^
+
+! tlds
+||.cam^$important
+||.chat^$important
+
+! .................................................................................................................
+! [D]
+
+! d
+||deliveryhero.*^
+||dfltv.org^
+||doodstream.com^
+||dsvplay.com^
+
+! cdns
+||doodcdn.io^
+
+! tlds
+||.date^$important
+||.dating^$important
+
+! .................................................................................................................
+! [E]
+
+! d
+||earnvids.com^
+||embdmstrplayer.com^
+||embedmaster.*^
+||embos.*^
+
+! .................................................................................................................
+! [F]
+
+! d
+||flixnet.*^
+||f-movie.*^
+||ffmovie.*^
+||ffmovies.*^
+||fmovie.*^
+||fmovies1.*^
+||fmovies.*^
+||foodora.*^
+
+! apis
+||fd-api.com^
+
+! cdns
+||flagcdn.com^
+
+! tlds
+||.fan^$important
+||.fans^$important
+||.fun^$important
+||.fyi^$important
+
+! ...
+! fd-api = Foodora API
+
+! .................................................................................................................
+! [G]
+
+! d
+||giphy.com^
+
+! tlds
+||.gay^$important
+
+! .................................................................................................................
+! [H]
+
+! d
+||hd4u.sbs^
+||hexa.*^
+||hotsflix.*^
+||hurawatch.*^
+
+! tlds
+||.hiv^$important
+||.hot^$important
+
+! ................................................................................................................. 
+! [I]
+
+! cdns
+||iamcdn.com^
+
+! .................................................................................................................
+! [L]
+
+! d
+||lulustream.com^
+
+! > tlds
+||.live^$important
+||.lgbt^$important
+||.lol^$important
+
+! .................................................................................................................
+! [M]
+
+! d
+||majorplay.net^
+||metasearx.*^
+||mixdrop.*^
+||multiembed.*^
+
+! apis
+||moviesapi.*^
+
+! tlds
+||.media^$important
+||.mov^$important
+
+! .................................................................................................................
+! [N]
+
+! d
+||nepu.*^
+||nontongo.*^
+
+! cdns
+||netrocdn.*^
+
+! .................................................................................................................
+! [O]
+
+! d
+||onlyflix.*^
+||opensubtitle.org^
+||openwebtorrent.com^
+
+! .................................................................................................................
+! [P]
+
+! d
+||peachify.*^
+||picuki.*^
+||pixlr.*^
+||pixnoy.*^
+||playmogo.com^
+||priv.au^
+||putlocker.*^
+
+! cdns
+||panheal-cdn.net^
+||phncdn.com^
+||pump-cdn.com^
+
+! tlds
+||.poker^$important
+||.porn^$important
+||.pro^$important
+
+! .................................................................................................................
+! [R]
+
+! d
+||reflected.net^
+||rivestream.*^
+
+! cdns
+||rdtcdn.com^
+||stfucdn.com^
+
+! .................................................................................................................
+! [S]
+
+! d
+||searx.*^
+||smashystream.com^
+||streamingnow.*^
+||streamix.*^
+
+! tlds
+||.sex^$important
+||.sexy^$important
+||.site^$important
+||.skin^$important
+||.stream^$important
+
+! .................................................................................................................
+! [T]
+
+! d
+||themoviedb.org^
+||tmdb.org^
+||tnastatic.com^
+||tumblr.com^
+
+! cdns
+||t8cdn.com^
+||tiktokcdn.com^
+
+! tlds
+||.to^$important
+||.top^$important
+||.tube^$important
+||.tv^$important
+
+! .................................................................................................................
+! [V]
+
+! d
+||vecpea.com^
+||vidapi.*^
+||vidcore.*^
+||videasy.*^
+||videm.*^
+||vidfast.*^
+||vidify.*^
+||vidlink.*^
+||vidking.*^
+||vidmoly.*^
+||vidnest.*^
+||vidphantom.*^
+||vidplayz.*^
+||vidplus.*^
+||vidrock.*^
+||vidspark.*^
+||vidsrc.*^
+||vidstore.com^
+||vidup.*^
+||vidy.*^
+||vidzee.*^
+||vimeos.net^
+||vix-content.net^
+||vixcloud.*^
+||vixsrc.*^
+||vdrk.*^
+||voe.*^
+||vsembed.*^
+
+! cdns
+||vscdn.*^
+
+! tlds
+||.virgin^$important
+||.vodka^$important
+
+! .................................................................................................................
+! [W]
+
+! d
+||webtorrent.*^
+||wowstreamingsofast.*^
+||ww6-fmovies.com^
+
+! tlds
+||.wang^$important
+||.watch^$important
+||.webcam^$important
+||.website^$important
+||.wtf^$important
+
+! .................................................................................................................
+! [X]
+
+! cdns
+||xhcdn.com^
+
+! tlds
+||.xxx^$important 
+||.xyz^$important
+
+! .................................................................................................................
+! [Y]
+
+! d
+||yesmovies.*^
+||yify-movies.*^
+||yify-torrent.*^
+||yify-yify.*^
+||yify.*^
+||yifycinema.com^
+||yifytorrentz.*^
+||youtu.be^
+||ytmp3tube.com^
+||yts.*^
+||yts-official.*^
+
+! sd
+||m.youtube.com^
+||mobile.youtube.com^
+
+! cdns
+||ypncdn.com^
