@@ -302,10 +302,10 @@
 ||vsembed.*^
 
 ! sd
-||core.vidzee.wtf^
-||data.vidsrc.sh^
-||player.vidzee.wtf^
 ||stream.vidapi.site^
+||data.vidsrc.sh^
+||core.vidzee.wtf^
+||player.vidzee.wtf^
 
 ! cdns
 ||vscdn.*^
