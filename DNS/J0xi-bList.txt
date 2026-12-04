@@ -278,6 +278,7 @@
 ||vidrock.*^
 ||vidspark.*^
 ||vidsrc.*^
+||vidsrc-embed.*^
 ||vidstore.com^
 ||vidup.*^
 ||vidy.*^
@@ -288,9 +289,17 @@
 ||vixsrc.*^
 ||vdrk.*^
 ||voe.*^
+||vscdn.*^
 ||vsembed.*^
 
+! sd
+||core.vidzee.wtf^
+||data.vidsrc.sh^
+||player.vidzee.wtf^
+||stream.vidapi.site^
+
 ! cdns
+||cdn.
 ||vscdn.*^
 
 ! tlds
