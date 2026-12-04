@@ -1,7 +1,7 @@
 ! Title: J0xi's Allowlist
 ! Info: Allowed Domains, Subdomains, APIs & CDNs 
+! https://github.com/J0xi/AdGuard/blob/main/DNS/J0xi-aList.txt
 ! 
-! https://codeberg.org/Ci0x/AdGuard/raw/branch/main/DNS/Ci0x-aList.txt
 ! .................................................................................................................
 ! [...]
 
