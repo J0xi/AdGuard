@@ -1,7 +1,6 @@
-! Title: Ci0x's Blocklist
+! Title: J0xi's Blocklist
 ! Info: Blocked Domains, Subdomains, APIs & CDNs
-! https://codeberg.org/Ci0x/AdGuard/src/branch/main/DNS/Ci0x-bList.txt
-! https://codeberg.org/Ci0x/AdGuard/raw/branch/main/DNS/Ci0x-bList.txt
+
 ! .................................................................................................................
 ! [123]
 
