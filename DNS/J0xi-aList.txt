@@ -1,7 +1,7 @@
 ! Title: J0xi's Allowlist
 ! Info: Allowed Domains, Subdomains, APIs & CDNs 
 ! https://github.com/J0xi/adG/blob/main/DNS/J0xi-aList.txt
-! https://raw.githubusercontent.com/J0xi/AdGuard/refs/heads/main/DNS/J0xi-aList.txt
+! https://raw.githubusercontent.com/J0xi/adG/refs/heads/main/DNS/J0xi-aList.txt
 ! .................................................................................................................
 ! [...]
 
@@ -59,8 +59,6 @@
 @@||cloudflare-dns.com^
 @@||cloudflare.com^
 @@||cloudfront.net^
-@@||codeberg.org^
-@@||cstatic.com^
 
 ! sd
 @@||dictionary.cambridge.org^
@@ -162,12 +160,6 @@
 @@||hcaptcha.com^
 
 ! .................................................................................................................
-! [I]
-
-! d
-@@||investopedia.com^
-
-! .................................................................................................................
 ! [J]
 
 ! d
@@ -192,7 +184,6 @@
 ! d
 @@||maps.google.com^
 @@||manualslib.com^
-@@||moneymanagerex.org^
 
 ! sd
 @@||static-data2.manualslib.com^ 
@@ -311,7 +302,6 @@
 @@||t.me^
 @@||tailscale.com^
 @@||techlore.tech^
-@@||telegram.org^
 @@||trustpilot.com^
 @@||twimg.com^
 
