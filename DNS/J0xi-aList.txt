@@ -1,1 +1,361 @@
+! Title: J0xi's Allowlist
+! Info: Allowed Domains, Subdomains, APIs & CDNs 
+! https://github.com/J0xi/AdGuard/blob/main/DNS/J0xi-aList.txt
+! https://raw.githubusercontent.com/J0xi/AdGuard/refs/heads/main/DNS/J0xi-aList.txt
+! .................................................................................................................
+! [...]
 
+! d
+||doubleclick.net^
+
+! .................................................................................................................
+! [A]
+
+! d
+@@||accuweather.com^
+@@||acleddata.com^
+@@||adguard-vpn.com^
+@@||adguard-vpn.online^
+@@||adobe.com^
+@@||adobe.io^
+@@||adtidy.org^
+@@||airvisual.com^
+@@||aliexpress.com^
+@@||alternativeto.net^
+@@||amazon.*^
+@@||arcgis.com^
+! 🇭🇺
+@@||arukereso.hu^ 
+
+! cdns
+@@||adguardcdn.com^
+@@||akcdn.net^
+@@||assetsconfigcdn.org^
+
+! ...
+! adtidy.org = AdGuard domain
+
+! .................................................................................................................
+! [B]
+
+! d
+@@||baidu.com^
+@@||brave.com^
+@@||britannica.com^
+! 🇭🇺
+@@||bejelentkezes.hu^
+
+! sd
+@@||bat.bing.com^
+
+! ...
+! baidu.com = Needed for Holosport goggles to work
+
+! .................................................................................................................
+! [C]
+
+! d
+@@||chatplayground.ai^
+@@||cloudflare-dns.com^
+@@||cloudflare.com^
+@@||cloudfront.net^
+@@||codeberg.org^
+@@||cstatic.com^
+
+! sd
+@@||dictionary.cambridge.org^
+@@||family.cloudflare-dns.com^
+
+! cdns
+@@||cdnpk.net^
+@@||cdn.consentmanager.net^
+
+! ...
+! cdnpk.net = Freepik Icons & Symbols
+
+! .................................................................................................................
+! [D]
+
+! d
+@@||deepl.com^
+! 🇭🇺
+@@||dijnet.hu^
+
+! sd
+@@||improving.duckduckgo.com^
+
+! .................................................................................................................
+! [E]
+
+! d
+@@||ebay.*^
+@@||ebaydesc.com^
+@@||ebayimg.com^
+
+! cdns
+@@||elfsightcdn.com^
+
+! .................................................................................................................
+! [F]
+
+! d
+@@||farfetch.com^
+@@||farfetch.net^
+@@||featureassets.org^
+@@||filen-1.net^
+@@||filen-2.net^
+@@||filen-3.net^
+@@||filen-4.net^
+@@||filen-5.net^
+@@||filen.io^
+@@||filen.net^
+@@||flightradar24.com^
+@@||fr24.com^
+@@||freedictionary.com^
+@@||freedom.to^
+
+! cdns
+@@||cdn.filen.io^
+
+! .................................................................................................................
+! [G]
+
+! d
+@@||garmin.com^
+@@||github.com^
+@@||github.dev^
+@@||githubusercontent.com^
+@@||googletagmanager.com^
+@@||gravatar.com^
+@@||gutenberg.org^
+! 🇺🇦
+@@||gov.ua^
+
+! sd
+@@||about.google^
+@@||account.google.com^
+@@||accounts.google.com^
+@@||chrome.google.com^
+@@||chromewebstore.google.com^
+@@||clients6.google.com^
+@@||cloud.google.com^
+@@||consent.google.com^
+@@||developers.google.com^
+@@||forcesafesearch.google.com^
+@@||mail.google.com^
+@@||maps.google.com^
+@@||myactivity.google.com^
+@@||pay.google.com^
+@@||play.google.com^
+! 🇷🇸
+@@||img.goglasi.com^
+@@||lpa.gov.rs^
+
+! apis
+@@||apis.google.com^
+@@||googleapis.com^
+
+! .................................................................................................................
+! [H]
+
+! d 
+@@||hcaptcha.com^
+
+! .................................................................................................................
+! [I]
+
+! d
+@@||investopedia.com^
+
+! .................................................................................................................
+! [J]
+
+! d
+@@||jip.com.ua^
+
+! .................................................................................................................
+! [L]
+
+! d
+@@||lenovo.com^
+@@||lenovomm.com^
+@@||liveuamap.com^
+! 🇺🇦
+@@||lun.ua^
+
+! sd
+@@||fpt.live.com^
+
+! .................................................................................................................
+! [M]
+
+! d
+@@||maps.google.com^
+@@||manualslib.com^
+@@||moneymanagerex.org^
+
+! sd
+@@||static-data2.manualslib.com^ 
+@@||static2.manualslib.com^
+
+@@||account.microsoft.com^
+@@||apps.microsoft.com^
+@@||aria.microsoft.com^
+@@||c1.microsoft.com^
+@@||cass.api.microsoft.com^
+@@||cdp.microsoft.com^
+@@||cloud.microsoft.com^
+@@||copilot.microsoft.com^
+@@||data.microsoft.com^
+@@||dcg.microsoft.com^
+@@||dds.microsoft.com^
+@@||edge.microsoft.com^
+@@||family.microsoft.com^
+@@||fpt.microsoft.com^
+@@||fs.microsoft.com^
+@@||go.microsoft.com^
+@@||graph.microsoft.com^
+@@||iris.microsoft.com^
+@@||learn.microsoft.com^
+@@||login.microsoft.com^
+@@||microsoftedge.microsoft.com^
+@@||mp.microsoft.com^
+@@||msdxcdn.microsoft.com^
+@@||officeclient.microsoft.com^
+@@||oneocsp.microsoft.com^
+@@||privacy.microsoft.com^
+@@||prss.microsoft.com^
+@@||services.microsoft.com^
+@@||smartscreen.microsoft.com^
+@@||store-images.microsoft.com^
+@@||storeedge.microsoft.com^
+@@||support.microsoft.com^
+@@||update.microsoft.com^
+@@||wdcp.microsoft.com^
+@@||wdcpalt.microsoft.com^
+
+@@||assets.msn.com^
+@@||c.msn.com^
+@@||data.msn.com^
+@@||ntp.msn.com^
+@@||staticview.msn.com^
+@@||windows.msn.com^
+
+! .................................................................................................................
+! [N]
+
+! d
+@@||njal.la^
+
+! .................................................................................................................
+! [O]
+
+! d
+! 🇭🇺
+@@||one.hu^
+
+! sd
+@@||ecs.office.com^
+
+! .................................................................................................................
+! [P]
+
+! d
+@@||paypal.com^
+@@||producthunt.com^
+@@||python.org^
+! 🇨🇭
+@@||proton.me^
+@@||protonvpn.com^
+
+! cdns
+! 🇨🇭
+@@||vpncdn.protonweb.com^
+
+! .................................................................................................................
+! [R]
+
+! d
+@@||researchgate.net^
+
+! cdns
+@@||cdn.rawgit.com^
+@@||cdn.riastatic.com^
+
+! .................................................................................................................
+! [S]
+
+! d
+@@||scribd.com^
+@@||simplelogin.io^
+@@||smspool.net^
+@@||sonetel.com^
+@@||sophosxl.net^
+
+! sd
+@@||wizard.samsungsemi.com^
+
+! cdns
+@@||sentry-cdn.com^
+@@||cdn.snigelweb.com^
+@@||transcend-cdn.com^
+
+! ...
+! sentry-cdn & transcend-cdn = Required by Etsy
+! wizard.samsungsemin.com = Required by Samsung SSD
+
+! .................................................................................................................
+! T
+
+! d
+@@||t.me^
+@@||tailscale.com^
+@@||techlore.tech^
+@@||telegram.org^
+@@||trustpilot.com^
+@@||twimg.com^
+
+! .................................................................................................................
+! [U]
+
+! d
+@@||understandingwar.org^
+
+! sd
+@@||csp.uber.com^
+
+! .................................................................................................................
+! [V]
+
+! d
+@@||vinted.com^
+! 🇭🇺
+@@||vinted.hu^
+ 
+! sd
+@@||images1.vinted.net^
+@@||services.visualstudio.com^
+
+! .................................................................................................................
+! [W]
+
+! d
+@@||whatsapp.com^
+@@||whatsapp.net^
+@@||wondershare.*^
+
+! sd
+@@||activity.windows.com^
+
+! .................................................................................................................
+! [X]
+
+! d
+@@||xdaimages.com^
+
+! .................................................................................................................
+! [Y]
+
+! d
+@@||youtube.com^
+@@||ytimg.com^
