@@ -27,6 +27,9 @@
 ! 🇭🇺
 @@||arukereso.hu^ 
 
+! apis
+@@||api.adguard.io^
+
 ! cdns
 @@||adguardcdn.com^
 @@||akcdn.net^
@@ -42,6 +45,7 @@
 @@||baidu.com^
 @@||brave.com^
 @@||britannica.com^
+@@||buymeacoffee.com^
 ! 🇭🇺
 @@||bejelentkezes.hu^
 
@@ -119,6 +123,7 @@
 ! [G]
 
 ! d
+@@||g2a.com^
 @@||garmin.com^
 @@||github.com^
 @@||github.dev^
@@ -184,6 +189,8 @@
 ! d
 @@||maps.google.com^
 @@||manualslib.com^
+@@||mcpservers.org^
+@@||myswimpro.com^
 
 ! sd
 @@||static-data2.manualslib.com^ 
@@ -257,6 +264,7 @@
 @@||python.org^
 ! 🇨🇭
 @@||proton.me^
+@@||protondownload.com^
 @@||protonvpn.com^
 
 ! cdns
@@ -308,6 +316,7 @@
 ! [U]
 
 ! d
+@@||usekudu.com^
 @@||understandingwar.org^
 
 ! sd
