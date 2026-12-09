@@ -1,6 +1,6 @@
 ! Title: J0xi's Blocklist
 ! Info: Blocked Domains, Subdomains, APIs & CDNs
-! https://github.com/J0xi/adG/blob/main/DNS/J0xi-bList.txt
+! https://github.com/J0xi/AdGuard/blob/main/DNS/J0xi-bList.txt
 ! https://raw.githubusercontent.com/J0xi/AdGuard/refs/heads/main/DNS/J0xi-bList.txt
 ! .................................................................................................................
 ! [123]
