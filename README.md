@@ -1,1 +1,1 @@
-# aDG
+# AdGuard
