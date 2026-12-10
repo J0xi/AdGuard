@@ -24,7 +24,6 @@
 @@||alternativeto.net^
 @@||amazon.*^
 @@||arcgis.com^
-! 🇭🇺
 @@||arukereso.hu^ 
 
 ! apis
@@ -36,6 +35,7 @@
 @@||assetsconfigcdn.org^
 
 ! ...
+! 🇭🇺 = arukereso.hu
 ! adtidy.org = AdGuard domain
 
 ! .................................................................................................................
@@ -46,7 +46,6 @@
 @@||brave.com^
 @@||britannica.com^
 @@||buymeacoffee.com^
-! 🇭🇺
 @@||bejelentkezes.hu^
 
 ! sd
@@ -58,7 +57,8 @@
 @@||brave-today-cdn.brave.com^
 
 ! ...
-! baidu.com = Needed for Holosport goggles to work
+! 🇭🇺 = bejelentkezes.hu
+! baidu.com = Needed by Holosport goggles
 
 ! .................................................................................................................
 ! [C]
@@ -85,11 +85,13 @@
 
 ! d
 @@||deepl.com^
-! 🇭🇺
 @@||dijnet.hu^
 
 ! sd
 @@||improving.duckduckgo.com^
+
+! ...
+! 🇭🇺 = dijnet.hu
 
 ! .................................................................................................................
 ! [E]
@@ -137,7 +139,6 @@
 @@||googletagmanager.com^
 @@||gravatar.com^
 @@||gutenberg.org^
-! 🇺🇦
 @@||gov.ua^
 
 ! sd
@@ -151,18 +152,21 @@
 @@||consent.google.com^
 @@||developers.google.com^
 @@||forcesafesearch.google.com^
+@@||img.goglasi.com^
+@@||lpa.gov.rs^
 @@||mail.google.com^
 @@||maps.google.com^
 @@||myactivity.google.com^
 @@||pay.google.com^
 @@||play.google.com^
-! 🇷🇸
-@@||img.goglasi.com^
-@@||lpa.gov.rs^
 
 ! apis
 @@||apis.google.com^
 @@||googleapis.com^
+
+! ...
+! 🇷🇸 = img.goglasi.com, lpa.gov.rs
+! 🇺🇦 = gov.ua
 
 ! .................................................................................................................
 ! [H]
@@ -184,12 +188,14 @@
 @@||lenovo.com^
 @@||lenovomm.com^
 @@||liveuamap.com^
-! 🇺🇦
 @@||lun.ua^
 
 ! sd
 @@||fpt.live.com^
 @@||location.live.net^
+
+! ...
+! 🇺🇦 = lun.ua
 
 ! .................................................................................................................
 ! [M]
@@ -203,12 +209,10 @@
 ! sd
 @@||static-data2.manualslib.com^ 
 @@||static2.manualslib.com^
-
 @@||account.microsoft.com^
 @@||apps.microsoft.com^
 @@||aria.microsoft.com^
 @@||c1.microsoft.com^
-@@||cass.api.microsoft.com^
 @@||cdp.microsoft.com^
 @@||cloud.microsoft.com^
 @@||copilot.microsoft.com^
@@ -236,16 +240,19 @@
 @@||store-images.microsoft.com^
 @@||storeedge.microsoft.com^
 @@||support.microsoft.com^
+@@||uhf.microsoft.com^
 @@||update.microsoft.com^
 @@||wdcp.microsoft.com^
 @@||wdcpalt.microsoft.com^
-
 @@||assets.msn.com^
 @@||c.msn.com^
 @@||data.msn.com^
 @@||ntp.msn.com^
 @@||staticview.msn.com^
 @@||windows.msn.com^
+
+! apis
+@@||cass.api.microsoft.com^
 
 ! .................................................................................................................
 ! [N]
@@ -257,11 +264,13 @@
 ! [O]
 
 ! d
-! 🇭🇺
 @@||one.hu^
 
 ! sd
 @@||ecs.office.com^
+
+! ...
+! 🇭🇺 = one.hu
 
 ! .................................................................................................................
 ! [P]
@@ -270,15 +279,16 @@
 @@||paypal.com^
 @@||prodregistryv2.org^
 @@||producthunt.com^
-@@||python.org^
-! 🇨🇭
 @@||proton.me^
 @@||protondownload.com^
 @@||protonvpn.com^
+@@||python.org^
 
 ! cdns
-! 🇨🇭
 @@||vpncdn.protonweb.com^
+
+! ...
+! ! 🇨🇭 = proton.me, protondownload.com, protonvpn.com, vpncdn.protonweb.com
 
 ! .................................................................................................................
 ! [R]
@@ -291,7 +301,7 @@
 @@||cdn.riastatic.com^
 
 ! .................................................................................................................
-! [S]
+! 
 
 ! d
 @@||scribd.com^
@@ -302,6 +312,7 @@
 
 ! sd
 @@||wizard.samsungsemi.com^
+@@||edge.skype.com^
 
 ! cdns
 @@||sentry-cdn.com^
@@ -336,7 +347,6 @@
 
 ! d
 @@||vinted.com^
-! 🇭🇺
 @@||vinted.hu^
  
 ! sd
@@ -345,6 +355,9 @@
 
 ! apis
 @@||api.visualstudio.com^
+
+! ...
+! 🇭🇺 = vinted.hu
 
 ! .................................................................................................................
 ! [W]
@@ -366,6 +379,7 @@
 
 ! sd
 images-eds-ssl.xboxlive.com
+
 ! .................................................................................................................
 ! [Y]
 
