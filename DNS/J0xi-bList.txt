@@ -14,7 +14,7 @@
 
 ! d
 ||abprintshop.com^
-@@||adyen.com^
+||adyen.com^
 ||abyssplayer.com^
 ||autoembed.*^
 ||azmovies.*^
