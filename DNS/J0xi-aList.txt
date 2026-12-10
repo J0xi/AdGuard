@@ -51,6 +51,7 @@
 
 ! sd
 @@||bat.bing.com^
+@@||search.safe.brave.com^
 
 ! ...
 ! baidu.com = Needed for Holosport goggles to work
