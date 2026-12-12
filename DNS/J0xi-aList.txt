@@ -9,7 +9,7 @@
 ||doubleclick.net^
 
 ! ...
-! doubleclick.net = Added for testing purposes
+! doubleclick.net = Needed by AdGuard DNS to read list
 
 ! .................................................................................................................
 ! A
@@ -250,6 +250,7 @@
 @@||support.microsoft.com^
 @@||uhf.microsoft.com^
 @@||update.microsoft.com^
+@@||visualstudio.microsoft.com^
 @@||wdcp.microsoft.com^
 @@||wdcpalt.microsoft.com^
 @@||assets.msn.com^
@@ -317,6 +318,7 @@
 @@||smspool.net^
 @@||sonetel.com^
 @@||sophosxl.net^
+@@||stripe.network^
 
 ! sd
 @@||wizard.samsungsemi.com^
@@ -338,7 +340,6 @@
 @@||tailscale.com^
 @@||techlore.tech^
 @@||trustpilot.com^
-@@||twimg.com^
 
 ! .................................................................................................................
 ! U
