@@ -71,6 +71,7 @@
 @@||cloudflare-dns.com^
 @@||cloudflare.com^
 @@||cloudfront.net^
+@@||codeberg.org^
 
 ! sd
 @@||dictionary.cambridge.org^
@@ -92,6 +93,7 @@
 
 ! sd
 @@||improving.duckduckgo.com^
+@@||thewindowsclub.disqus.com^
 
 ! ...
 ! 🇭🇺 = dijnet.hu
