@@ -71,6 +71,7 @@
 ||deliveryhero.net^
 ||deliveryhero.io^
 ||dfltv.org^
+||dood.*^
 ||doodstream.com^
 ||dsvplay.com^
 
@@ -98,6 +99,7 @@
 ||f-movie.*^
 ||ffmovie.*^
 ||ffmovies.*^
+||flixhq.*^
 ||fmovie.*^
 ||fmovies1.*^
 ||fmovies.*^
@@ -243,8 +245,13 @@
 ! d
 ||searx.*^
 ||smashystream.com^
+||solarmovie.*^
+||solarmoviez.*^
 ||streamingnow.*^
 ||streamix.*^
+||streamtape.*^
+||streamwish.*^
+||supervideo.*^
 
 ! tlds
 ||.sex^$important
@@ -281,6 +288,7 @@
 ||vidcore.*^
 ||videasy.*^
 ||videm.*^
+||vidembed.*^
 ||vidfast.*^
 ||vidify.*^
 ||vidlink.*^
